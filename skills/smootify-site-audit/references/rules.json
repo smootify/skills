@@ -1,6 +1,6 @@
 {
   "$comment": "GENERATO da tools/contract-to-rules.ts. Non modificare a mano: i tag si correggono nel contratto (storefront, v2/docs/markup-contract.md §1), i valori degli attributi nel glossario (designer-app, catalog-worker/glossary.json, pubblicato sul CDN), e poi si rigenera.",
-  "generatedAt": "2026-11-24",
+  "generatedAt": "2026-11-30",
   "sources": {
     "contract": "v2/docs/markup-contract.md §1 (dai sorgenti 2.0), §2 Form fields, §2.15 Generic build only (Astro, D4), §2.16 Other attributes e §4 Webflow classes and structures",
     "glossary": "https://cdn.smootify.io/components-v2/glossary.json (runtime 2.0, sha256 f7c7838b17412ae2)",
@@ -1145,7 +1145,7 @@
       "kind": "element",
       "registered": true,
       "selector": false,
-      "purpose": "One line of the box, cloned from the first box-item for each picked item.",
+      "purpose": "One line of the box, cloned from the first box-item for each picked item. Inside cart-item the cart draws it instead: one copy per component of a line with components, a Magic Box or a Shopify fixed bundle, with no add-on (the Magic Box extension loads only where a smootify-magic-box is).",
       "onlyIn2": false,
       "reference": "https://www.smootify.io/docs/reference/elements/box-item",
       "section": "Extensions",
@@ -1164,13 +1164,11 @@
       "outsideContext": {
         "effect": "inert",
         "debugger": false,
-        "detail": "needs the data-hash the box cart writes"
+        "detail": "needs the data-hash the box cart writes (in cart-item: removed on a line without components)"
       },
       "requires": {
         "plan": null,
-        "extensions": [
-          "Magic Box"
-        ],
+        "extensions": [],
         "accounts": false
       },
       "serverPlanOnly": false,
@@ -20396,7 +20394,7 @@
       "name": "data-smootify-products",
       "inside": [],
       "on": null,
-      "note": "`<script type=\"application/json\">` — the seed (§5.7); with `data-country`, `data-language` and `data-primary-market` (the seed's country is the shop's primary market, which a visitor with no country fits)",
+      "note": "`<script type=\"application/json\">` — the seed (§5.7); with `data-country` and `data-language` (no `data-country`: the shop's primary market, which a visitor with no country fits; `data-primary-market` is still read for pages built before 2.0's markets migration, the builder no longer writes it)",
       "builds": [
         "generic"
       ],
@@ -20409,7 +20407,7 @@
       "name": "data-smootify-collection",
       "inside": [],
       "on": null,
-      "note": "`<script type=\"application/json\">` — the seed (§5.7); with `data-country`, `data-language` and `data-primary-market` (the seed's country is the shop's primary market, which a visitor with no country fits)",
+      "note": "`<script type=\"application/json\">` — the seed (§5.7); with `data-country` and `data-language` (no `data-country`: the shop's primary market, which a visitor with no country fits; `data-primary-market` is still read for pages built before 2.0's markets migration, the builder no longer writes it)",
       "builds": [
         "generic"
       ],
@@ -20422,7 +20420,7 @@
       "name": "data-smootify-seed",
       "inside": [],
       "on": null,
-      "note": "`<script type=\"application/json\">` — the seed (§5.7); with `data-country`, `data-language` and `data-primary-market` (the seed's country is the shop's primary market, which a visitor with no country fits)",
+      "note": "`<script type=\"application/json\">` — the seed (§5.7); with `data-country` and `data-language` (no `data-country`: the shop's primary market, which a visitor with no country fits; `data-primary-market` is still read for pages built before 2.0's markets migration, the builder no longer writes it)",
       "builds": [
         "generic"
       ],
@@ -21603,7 +21601,7 @@
             "data-smootify-seed"
           ],
           "on": "`<script type=\"application/json\">`",
-          "does": "the seed (§5.7); with `data-country`, `data-language` and `data-primary-market` (the seed's country is the shop's primary market, which a visitor with no country fits)",
+          "does": "the seed (§5.7); with `data-country` and `data-language` (no `data-country`: the shop's primary market, which a visitor with no country fits; `data-primary-market` is still read for pages built before 2.0's markets migration, the builder no longer writes it)",
           "replaces": []
         }
       ],

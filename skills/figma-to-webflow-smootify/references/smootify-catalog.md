@@ -1,7 +1,7 @@
 # Smootify catalogue
 
 GENERATO da `tools/contract-to-rules.ts`. Non modificare a mano.
-Fonte: `v2/docs/markup-contract.md` §1 nel repo storefront (scritta dai sorgenti 2.0) · rigenerato il 2026-11-24.
+Fonte: `v2/docs/markup-contract.md` §1 nel repo storefront (scritta dai sorgenti 2.0) · rigenerato il 2026-11-30.
 
 Serve ad annotare i layer Figma: dice quale tag mettere in `@tag`, dentro cosa deve stare, cosa deve
 contenere e quali attributi sono leciti in `@attr`.
@@ -37,7 +37,7 @@ se non c'è: si rimuove dalla pagina, resta inerte o dà errore.
 | `addon-popover` | Popover listing the nested product's variants as add-ons. | `smootify-add-to-cart smootify-product`; non in `.w-condition-invisible` | uno fra `[popover] a`, `[popover] button:not([popovertarget])` | si rimuove | — | `quantity`, `show-price`, `allow-unselect`, `id` |
 | `addon-select` | Select whose options are the nested product's variants as add-ons. | `smootify-add-to-cart smootify-product`; non in `.w-condition-invisible` | `select` | si rimuove | — | `quantity`, `id` |
 | `addon-swatches` | One button per value or variant of the nested product as add-ons. | `smootify-add-to-cart smootify-product`; non in `.w-condition-invisible` | `button:not([popovertarget])` | si rimuove | — | `quantity`, `allow-unselect`, `id` |
-| `box-item` | One line of the box, cloned from the first box-item for each picked item. | `smootify-magic-box-cart` o `cart-item` | — | resta inerte | "Magic Box" | `data-hash` |
+| `box-item` | One line of the box, cloned from the first box-item for each picked item. Inside cart-item the cart draws it instead: one copy per component of a line with components, a Magic Box or a Shopify fixed bundle, with no add-on (the Magic Box extension loads only where a smootify-magic-box is). | `smootify-magic-box-cart` o `cart-item` | — | resta inerte | — | `data-hash` |
 | `button[data-is="direct-add-to-cart"]` | Button that adds the product's current variant to the cart without a form. | `smootify-product` | — | si rimuove | — | `data-is` |
 | `button[data-is="preferences-button"]` | Opens the preferences panel of the page's cookie banner; shown only where the consent applies (2.0). | ovunque | — | si rimuove | — | `data-is` |
 | `country-switcher` | Lists the market's countries in a Webflow dropdown or a popover and changes country on a pick; when Shopify has a language with the country's ISO code (IT → Italian) it changes language too. With Webflow Localization (a Webflow locale switcher, or the page's hreflang alternate links) the language goes through Webflow: the page moves to that language's locale (it-IT before it when the site has both), and without a locale for that language only the country changes. Generic build (Astro): the countries are the Shopify markets' (availableCountries of the localization); the locales are the site's [locales] a[hreflang] links, else the head's link[rel="alternate"][hreflang], and a pick that finds a locale for the country's ISO code (IT → the Italian page) changes the country, then the language, then goes to that page; without locales or without a matching one only the country changes and the page stays. On a site with locales the language and market links of [locales] (same page in the other language) are the way, since the country change alone leaves the page's language and prices out of step. | ovunque | uno fra `.w-dropdown .w-dropdown-link`, `[popover] :is(a, button:not([popovertarget]))` | si rimuove | — | — |
@@ -534,7 +534,7 @@ Fonte: `v2/docs/markup-contract.md` §2.15 e §4.
 | `data-smootify-site` | `<html>` (the loader writes it from its `data-site`) | the site id: licence `keys/<id>.json` | `data-wf-site` |
 | `data-smootify-build` | `<html>` | the build date: licence cache-buster, persistent cache expiry | `Last Published:` |
 | `data-smootify-item-slug` | `<html>` | the product page's handle | `data-wf-item-slug` |
-| `data-smootify-products`, `data-smootify-collection`, `data-smootify-seed` | `<script type="application/json">` | the seed (§5.7); with `data-country`, `data-language` and `data-primary-market` (the seed's country is the shop's primary market, which a visitor with no country fits) | — |
+| `data-smootify-products`, `data-smootify-collection`, `data-smootify-seed` | `<script type="application/json">` | the seed (§5.7); with `data-country` and `data-language` (no `data-country`: the shop's primary market, which a visitor with no country fits; `data-primary-market` is still read for pages built before 2.0's markets migration, the builder no longer writes it) | — |
 
 La classe del confine di una card è `.sm-dyn-item` (anche in Webflow è già la classe degli
 elementi non-CMS). L'evento del documento `smootify:render` parte dove la build Webflow riavvia
