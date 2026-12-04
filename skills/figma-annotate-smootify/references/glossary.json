@@ -4105,6 +4105,24 @@
 			]
 		},
 		{
+			"id": "cart-item",
+			"label": "Cart line",
+			"inside": ["cart-item"],
+			"name": "cart-item-condition",
+			"items": [
+				{
+					"label": "Free gift",
+					"value": "free-gift",
+					"note": "The gift of a Smootify gift discount, such as a «Free» label"
+				},
+				{
+					"label": "Not the free gift",
+					"value": "not-free-gift",
+					"note": "The other lines: the price, the quantity, a discount's label"
+				}
+			]
+		},
+		{
 			"id": "magic-box",
 			"label": "Magic box",
 			"inside": ["smootify-magic-box-cart"],

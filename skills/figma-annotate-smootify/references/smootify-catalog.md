@@ -1,7 +1,7 @@
 # Smootify catalogue
 
 GENERATO da `tools/contract-to-rules.ts`. Non modificare a mano.
-Fonte: `v2/docs/markup-contract.md` §1 nel repo storefront (scritta dai sorgenti 2.0) · rigenerato il 2026-11-30.
+Fonte: `v2/docs/markup-contract.md` §1 nel repo storefront (scritta dai sorgenti 2.0) · rigenerato il 2026-12-04.
 
 Serve ad annotare i layer Figma: dice quale tag mettere in `@tag`, dentro cosa deve stare, cosa deve
 contenere e quali attributi sono leciti in `@attr`.
@@ -270,6 +270,10 @@ elemento col tag button) e se ripete l'elemento lo dice il glossario, o `attribu
 ### `cart-item=…` (19)
 
 `compare-at-price` · `compare-at-total` · `discount` · `discount-percentage` · `image` · `options` · `price` · `product-image` · `quantity` · `savings` · `sku` · `subtotal` · `title` · `total` · `unit-price` · `url` · `variant-title` · `variant-url` · `vendor`
+
+### `cart-item-condition=…` (2)
+
+`free-gift` · `not-free-gift`
 
 ### `collection=…` (8)
 

@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.0.0-beta.49 · 2026-12-04
+
+- Rules, catalogs and glossary from Smootify 2.0.0-beta.18: inside a `cart-item`, `cart-item-condition="free-gift"` shows an element only on the free gift's line (its `cart-item` gets `is-free-gift`), `cart-item-condition="not-free-gift"` only on the other lines.
+
 ## 2.0.0-beta.48 · 2026-11-30
 
 - Rules and catalogs from Smootify 2.0.0-beta.17: the seed of an Astro build no longer writes `data-primary-market` (a page built with no country carries no `data-country` and fits a first-time visitor); `box-item` inside `cart-item` needs no add-on, the cart lists the products of a Magic Box or a Shopify fixed bundle on every plan.
