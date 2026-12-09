@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.0.0-beta.50 · 2026-12-09
+
+- Rules and catalogs from Smootify 2.0.0-beta.20: `subscription-swatches` is hidden while the chosen variant has no selling plan and shows again for a variant with plans, so the audit reports it as removed only without `.w-tabs`, no longer when the product has no selling plans.
+
 ## 2.0.0-beta.49 · 2026-12-04
 
 - Rules, catalogs and glossary from Smootify 2.0.0-beta.18: inside a `cart-item`, `cart-item-condition="free-gift"` shows an element only on the free gift's line (its `cart-item` gets `is-free-gift`), `cart-item-condition="not-free-gift"` only on the other lines.

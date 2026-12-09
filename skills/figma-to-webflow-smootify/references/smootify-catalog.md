@@ -1,7 +1,7 @@
 # Smootify catalogue
 
 GENERATO da `tools/contract-to-rules.ts`. Non modificare a mano.
-Fonte: `v2/docs/markup-contract.md` §1 nel repo storefront (scritta dai sorgenti 2.0) · rigenerato il 2026-12-04.
+Fonte: `v2/docs/markup-contract.md` §1 nel repo storefront (scritta dai sorgenti 2.0) · rigenerato il 2026-12-09.
 
 Serve ad annotare i layer Figma: dice quale tag mettere in `@tag`, dentro cosa deve stare, cosa deve
 contenere e quali attributi sono leciti in `@attr`.
@@ -116,7 +116,7 @@ se non c'è: si rimuove dalla pagina, resta inerte o dà errore.
 | `subscription-cancel` | Form that cancels the contract of its wrapper and reloads the page. | `customer-subscription` o `subscription-page` | `form` | si rimuove | Customer Accounts | — |
 | `subscription-page` | Renders the single subscription contract named in the page url. | ovunque | — | resta inerte | Customer Accounts | — |
 | `subscription-pause` | Form that pauses the active contract of its wrapper and reloads the page. | `customer-subscription` o `subscription-page` | `form` | si rimuove | Customer Accounts | — |
-| `subscription-swatches` | Webflow tabs and radios that choose a selling plan. | `smootify-product` | `.w-tabs`, `.w-tab-link`, `.w-tab-pane` | si rimuove | — | `auto-select-plan`, `auto-select-index`, `data-selected-group`, `data-selected-option-index` |
+| `subscription-swatches` | Webflow tabs and radios that choose a selling plan. 2.0: hidden (display: none) while the variant has no plan, shown again for a variant with plans; a variant without the chosen plan drops it. | `smootify-product` | `.w-tabs`, `.w-tab-link`, `.w-tab-pane` | si rimuove | — | `auto-select-plan`, `auto-select-index`, `data-selected-group`, `data-selected-option-index` |
 | `urgent-cart-countdown` | Counts down a cart reservation and empties the cart when it ends. | ovunque | — | resta inerte | — | `data-time`, `data-on-end`, `data-redirect-to` |
 | `variant-dropdown` | Webflow dropdown whose links are the values of a product option. | `smootify-product`; non in `.w-condition-invisible` | `.w-dropdown`, `.w-dropdown-link` | si rimuove | — | `data-option`, `data-option-name`, `avoid-option-update` |
 | `variant-popover` | Popover whose links or buttons are the values of a product option. | `smootify-product`; non in `.w-condition-invisible` | uno fra `[popover] a`, `[popover] button:not([popovertarget])` | si rimuove | — | `data-option`, `data-option-name`, `avoid-option-update` |

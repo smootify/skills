@@ -1,6 +1,6 @@
 {
   "$comment": "GENERATO da tools/contract-to-rules.ts. Non modificare a mano: i tag si correggono nel contratto (storefront, v2/docs/markup-contract.md §1), i valori degli attributi nel glossario (designer-app, catalog-worker/glossary.json, pubblicato sul CDN), e poi si rigenera.",
-  "generatedAt": "2026-12-04",
+  "generatedAt": "2026-12-09",
   "sources": {
     "contract": "v2/docs/markup-contract.md §1 (dai sorgenti 2.0), §2 Form fields, §2.15 Generic build only (Astro, D4), §2.16 Other attributes e §4 Webflow classes and structures",
     "glossary": "https://cdn.smootify.io/components-v2/glossary.json (runtime 2.0, sha256 0ceebc8a8edf81c8)",
@@ -6716,7 +6716,7 @@
       "kind": "element",
       "registered": true,
       "selector": false,
-      "purpose": "Webflow tabs and radios that choose a selling plan.",
+      "purpose": "Webflow tabs and radios that choose a selling plan. 2.0: hidden (display: none) while the variant has no plan, shown again for a variant with plans; a variant without the chosen plan drops it.",
       "onlyIn2": false,
       "reference": "https://www.smootify.io/docs/reference/elements/subscription-swatches",
       "section": "Pickers and add-ons",
@@ -6738,7 +6738,7 @@
       "outsideContext": {
         "effect": "removed",
         "debugger": false,
-        "detail": "also when the product has no selling plans"
+        "detail": "without .w-tabs"
       },
       "requires": {
         "plan": null,
