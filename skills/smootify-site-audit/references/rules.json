@@ -5845,7 +5845,7 @@
       "kind": "element",
       "registered": true,
       "selector": false,
-      "purpose": "Faceted product list: runs the search, renders the cards, active chips, count and pagination, and hosts the filter and sort widgets.",
+      "purpose": "Faceted product list: runs the search, renders the cards, active chips, count and pagination, and hosts the filter and sort widgets. auto-close-details here and allow-reset on a facet are on only with the value \"true\".",
       "onlyIn2": false,
       "reference": "https://www.smootify.io/docs/reference/elements/smootify-search-discovery",
       "section": "Search & discovery",
@@ -21294,7 +21294,7 @@
         "field": "button",
         "required": false,
         "requiredNote": "",
-        "does": "the box goes straight to checkout (also `data-buy-now`)"
+        "does": "the box goes straight to checkout (or `data-buy-now=\"true\"` on `smootify-magic-box-cart` itself: every submit goes to checkout; an empty value does nothing)"
       },
       {
         "name": "any name",

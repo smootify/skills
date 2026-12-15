@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.0.1 · 2026-12-15
+
+- Rules and catalogs from the Smootify 2.0.0 markup contract, corrected: `data-buy-now` goes only on `smootify-magic-box-cart` and needs the value `"true"` (every submit goes to checkout; an empty value does nothing); `allow-reset` on a facet and `auto-close-details` on Search & discovery are on only with `="true"`.
+
 ## 2.0.0 · 2026-12-15
 
 - The stable release, with Smootify 2.0.0: the same skills as 2.0.0-beta.50. The zips move to `cdn.smootify.io/skills/latest/`.
