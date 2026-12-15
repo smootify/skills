@@ -4,7 +4,7 @@ Skills for AI agents that build stores with [Smootify](https://www.smootify.io),
 Webflow and Shopify. They follow the Smootify 2.0 markup contract and glossary, so your agent writes the elements and
 attributes Smootify reads, and checks them.
 
-> **Beta.** This is `2.0.0-beta.1`: the skills are being tested on real projects. Expect changes before 2.0.0.
+> **2.0.0.** The stable release, for Smootify 2.0.
 
 | Skill | What it does |
 |---|---|
@@ -42,14 +42,14 @@ Download the zip of a skill and upload it in **Settings → Customize → Skills
 
 | Skill | Zip |
 |---|---|
-| Figma annotation | [figma-annotate-smootify.zip](https://cdn.smootify.io/skills/beta/figma-annotate-smootify.zip) |
-| Figma to Webflow | [figma-to-webflow-smootify.zip](https://cdn.smootify.io/skills/beta/figma-to-webflow-smootify.zip) |
-| Site audit | [smootify-site-audit.zip](https://cdn.smootify.io/skills/beta/smootify-site-audit.zip) |
-| Iterate | [smootify-iterate.zip](https://cdn.smootify.io/skills/beta/smootify-iterate.zip) |
-| Custom script | [smootify-custom-script.zip](https://cdn.smootify.io/skills/beta/smootify-custom-script.zip) |
+| Figma annotation | [figma-annotate-smootify.zip](https://cdn.smootify.io/skills/latest/figma-annotate-smootify.zip) |
+| Figma to Webflow | [figma-to-webflow-smootify.zip](https://cdn.smootify.io/skills/latest/figma-to-webflow-smootify.zip) |
+| Site audit | [smootify-site-audit.zip](https://cdn.smootify.io/skills/latest/smootify-site-audit.zip) |
+| Iterate | [smootify-iterate.zip](https://cdn.smootify.io/skills/latest/smootify-iterate.zip) |
+| Custom script | [smootify-custom-script.zip](https://cdn.smootify.io/skills/latest/smootify-custom-script.zip) |
 
-`beta` always holds the latest beta; each version also stays at its own address, such as
-`https://cdn.smootify.io/skills/2.0.0-beta.1/figma-annotate-smootify.zip`. To update, upload the new zip in place of the
+`latest` always holds the latest release; each version also stays at its own address, such as
+`https://cdn.smootify.io/skills/2.0.0/figma-annotate-smootify.zip`. To update, upload the new zip in place of the
 old one. On a Team or Enterprise plan, an admin can provide them to the whole organization from this repository.
 
 ### Other agents
@@ -59,8 +59,7 @@ Each skill is a folder with a `SKILL.md`: copy it where your agent reads skills.
 ## Versions
 
 The plugin's version is in `.claude-plugin/plugin.json` and in [CHANGELOG.md](CHANGELOG.md). Each release has a tag and
-a GitHub release with the zips. Betas (`2.0.0-beta.N`) come first; `2.0.0` follows once the skills have held up on real
-stores.
+a GitHub release with the zips. Fixes ship as `2.0.x`, new features as `2.x.0`.
 
 ## License
 

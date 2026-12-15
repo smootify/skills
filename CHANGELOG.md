@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.0.0 · 2026-12-15
+
+- The stable release, with Smootify 2.0.0: the same skills as 2.0.0-beta.50. The zips move to `cdn.smootify.io/skills/latest/`.
+
 ## 2.0.0-beta.50 · 2026-12-09
 
 - Rules and catalogs from Smootify 2.0.0-beta.20: `subscription-swatches` is hidden while the chosen variant has no selling plan and shows again for a variant with plans, so the audit reports it as removed only without `.w-tabs`, no longer when the product has no selling plans.
